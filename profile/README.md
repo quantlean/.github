@@ -1,6 +1,4 @@
-<center>
-  <img src="./logo-white.png" width="256px" alt="quantlean">
-</center>
+<img src="./logo-white.png" align="center" width="256px" alt="quantlean">
 
 **QuantConnect's LEAN engine as an npm package. Strategies in TypeScript. No Docker, no .NET SDK, no Python, no account.**
 
