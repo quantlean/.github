@@ -26,7 +26,7 @@ Node 20 or newer on Linux, macOS or Windows. MIT licensed.
 
 ## In this organization
 
-- [**leanjs**](https://github.com/leanjs-dev/leanjs): the package. The engine build and its patches, the CLI, the typings, the regression harness, 27 example projects whose READMEs double as the test suite, and the design documentation.
+- [**leanjs**](https://github.com/quantlean/quantlean): the package. The engine build and its patches, the CLI, the typings, the regression harness, 27 example projects whose READMEs double as the test suite, and the design documentation.
 
 ## Where to start
 
